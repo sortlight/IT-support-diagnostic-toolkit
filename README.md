@@ -1,5 +1,7 @@
-# Automated System Diagnostic Toolkit
+# IT Support Automated System Diagnostic Toolkit
 
+[![Bash](https://img.shields.io/badge/Bash-Scripting-green.svg)](https://www.gnu.org/software/bash/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 IT support can get messy fast. One minute a user is complaining about a sluggish laptop, the next a critical service has stopped and your storage is full. Checking every single issue by hand takes time and like my dad use to say "Time is money".
 
